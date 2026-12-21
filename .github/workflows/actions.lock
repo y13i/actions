@@ -12,7 +12,7 @@ workflows:
         - 'tj-actions/branch-names@v9.0.2'
     '.github/workflows/renovate.yml':
         - 'actions/create-github-app-token@v3.4.0'
-        - 'renovatebot/github-action@v48.0.1'
+        - 'renovatebot/github-action@v48.0.3'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -44,9 +44,9 @@ dependencies:
         commit: 'sha1-f87e5991a6d7451dcb8d9637bfbc97413f497069'
         owner_id: 5429470
         repo_id: 288485773
-    'renovatebot/github-action@v48.0.1':
-        ref: 'v48.0.1'
-        commit: 'sha1-6ade2f452bcca36cb9f578a9ca21cb1f16894fa5'
+    'renovatebot/github-action@v48.0.3':
+        ref: 'v48.0.3'
+        commit: 'sha1-cd01a7e29b5091242878d716318b19d554f7ee30'
         owner_id: 38656520
         repo_id: 252754603
     'tj-actions/branch-names@v9.0.2':
